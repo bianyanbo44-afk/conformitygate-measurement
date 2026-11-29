@@ -140,8 +140,9 @@ Indian AUROC of 0.796 and do not establish transfer to unobserved settings.
 
 The 27.06-percentage-point gains at 5% and 10% compare the first policy
 with unranked EPA review. Paired identifier-cluster bootstrap 95% intervals
-are 11.56-48.06 and 3.90-39.79 points, respectively. Queue sizes count
-deployment blocks drawn from 40 U.S. identifiers, not independent sensors.
+are 11.56-48.06 and 3.90-39.79 points, respectively. The 12-, 24-, and 47-block queues contain blocks from 6, 15, and 24 of
+the 40 U.S. identifiers, respectively. These counts refer to deployment
+blocks, not independent sensors.
 All-deployment product yield is 129/231 for score nomination and 130/231
 for fixed EPA. Candidate enrichment, review precision, and overall product
 yield are distinct outcomes.
@@ -150,6 +151,9 @@ yield are distinct outcomes.
 saved scores. The corresponding public numerical checks are under
 `revision_20261129_R2/results/`. No calibration or conformity model is refitted.
 The workflow labels distinguish same-period verification from future audits.
+After materializing the scientific artifacts, run
+`python revision_20261129_R2/src/queue_identifiers_r2.py` to reproduce
+the identifier counts in `revision_20261129_R2/results/review_queue_identifiers.csv`.
 
 ## Evidence
 

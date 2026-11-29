@@ -1,0 +1,4 @@
+dataset,policy,prior_audit_days,review_fraction,review_blocks,conforming_in_review,distinct_identifiers_in_review,identifiers_in_pool
+EPA_US_24h,score_nomination_then_order,0,0.05,12,10,6,40
+EPA_US_24h,score_nomination_then_order,0,0.1,24,20,15,40
+EPA_US_24h,score_nomination_then_order,0,0.2,47,32,24,40
