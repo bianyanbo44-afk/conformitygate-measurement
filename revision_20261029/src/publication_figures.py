@@ -255,14 +255,15 @@ def run():
     scores=pd.concat([pd.read_csv(RES/'main_uk_scores.csv.gz',low_memory=False),pd.read_csv(RES/'main_external_scores.csv.gz',low_memory=False)],ignore_index=True)
     assert scores.evaluable.all() and scores.conforms.notna().all()
     scores['conforms']=scores.conforms.astype(int)
-    framework();transfer(ranking);review();ablations(ranking);within_pipeline(scores);discrimination_curves(scores,ranking)
+    # Figure 1 is drawn by revision_20261129_R2/figure1_mechanism; framework() keeps the earlier workflow figure.
+    transfer(ranking);review();ablations(ranking);within_pipeline(scores);discrimination_curves(scores,ranking)
     inputs=['ranking.csv','within_pipeline.csv','main_uk_scores.csv.gz','main_external_scores.csv.gz','selected_products.csv.gz']
     manifest={'inputs':{p:hashlib.sha256((RES/p).read_bytes()).hexdigest() for p in inputs},
         'source_files':[p.name for p in sorted(RES.glob('figure*_source.csv*'))],
-        'scope':'Five main figures and supplementary ROC/PR; all declared strata/candidates; no model refitting',
+        'scope':'Four main figures (Figure 1 is drawn separately) and supplementary ROC/PR; all declared strata/candidates; no model refitting',
         'bootstrap':{'draws':NBOOT,'seed':SEED,'clusters':'UK site-device; India blocks conditional on three site aggregates; U.S. identifiers'},
         'export':{'width_mm':182.88,'formats':['PDF','SVG','PNG','TIFF'],'raster_dpi':600,'font':'Arial','body_font_pt':'6.7–7','panel_font_pt':8}}
     (REV/'qa/figure_source_manifest.json').write_text(json.dumps(manifest,indent=2),encoding='utf-8')
-    print('Exported five main and one supplementary figure sets, with source data.',flush=True)
+    print('Exported four main and one supplementary figure sets, with source data.',flush=True)
 
 if __name__=='__main__':run()

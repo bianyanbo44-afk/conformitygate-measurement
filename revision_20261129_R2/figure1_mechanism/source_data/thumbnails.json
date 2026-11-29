@@ -1,0 +1,554 @@
+{
+ "UK": {
+  "block_id": "QUANT_0060",
+  "dataset": "QUANT",
+  "audit": [
+   {
+    "day": -7,
+    "cf1": 21.335,
+    "reference": 10.712
+   },
+   {
+    "day": -6,
+    "cf1": 13.28,
+    "reference": 6.814
+   },
+   {
+    "day": -5,
+    "cf1": 4.517,
+    "reference": 5.194
+   },
+   {
+    "day": -4,
+    "cf1": 9.906,
+    "reference": 5.21
+   },
+   {
+    "day": -3,
+    "cf1": 8.01,
+    "reference": 4.733
+   },
+   {
+    "day": -2,
+    "cf1": 4.048,
+    "reference": 3.011
+   },
+   {
+    "day": -1,
+    "cf1": 4.825,
+    "reference": 6.421
+   }
+  ],
+  "assessment": [
+   {
+    "day": 0,
+    "cf1": 4.634,
+    "reference": 7.853
+   },
+   {
+    "day": 1,
+    "cf1": 5.506,
+    "reference": 2.754
+   },
+   {
+    "day": 2,
+    "cf1": 3.015,
+    "reference": 3.723
+   },
+   {
+    "day": 3,
+    "cf1": 2.744,
+    "reference": 3.413
+   },
+   {
+    "day": 4,
+    "cf1": 4.115,
+    "reference": 3.51
+   },
+   {
+    "day": 5,
+    "cf1": 10.153,
+    "reference": 5.562
+   },
+   {
+    "day": 6,
+    "cf1": 18.595,
+    "reference": 9.608
+   },
+   {
+    "day": 7,
+    "cf1": 19.111,
+    "reference": 11.071
+   },
+   {
+    "day": 8,
+    "cf1": 23.165,
+    "reference": 12.928
+   },
+   {
+    "day": 9,
+    "cf1": 26.438,
+    "reference": 13.727
+   },
+   {
+    "day": 10,
+    "cf1": 26.218,
+    "reference": 15.161
+   },
+   {
+    "day": 11,
+    "cf1": 20.489,
+    "reference": 13.407
+   },
+   {
+    "day": 12,
+    "cf1": 23.504,
+    "reference": 13.873
+   },
+   {
+    "day": 13,
+    "cf1": 20.128,
+    "reference": 11.996
+   },
+   {
+    "day": 14,
+    "cf1": 16.665,
+    "reference": 7.656
+   },
+   {
+    "day": 15,
+    "cf1": 15.491,
+    "reference": 8.276
+   },
+   {
+    "day": 16,
+    "cf1": 8.317,
+    "reference": 5.509
+   },
+   {
+    "day": 17,
+    "cf1": 9.7,
+    "reference": 5.604
+   },
+   {
+    "day": 18,
+    "cf1": 10.346,
+    "reference": 6.193
+   },
+   {
+    "day": 19,
+    "cf1": 6.657,
+    "reference": 4.712
+   },
+   {
+    "day": 20,
+    "cf1": 10.635,
+    "reference": 5.439
+   },
+   {
+    "day": 21,
+    "cf1": 8.846,
+    "reference": 5.165
+   },
+   {
+    "day": 22,
+    "cf1": 10.655,
+    "reference": 7.258
+   },
+   {
+    "day": 25,
+    "cf1": 6.125,
+    "reference": 6.199
+   },
+   {
+    "day": 26,
+    "cf1": 13.751,
+    "reference": 8.162
+   },
+   {
+    "day": 27,
+    "cf1": 26.232,
+    "reference": 10.606
+   },
+   {
+    "day": 28,
+    "cf1": 6.698,
+    "reference": 2.661
+   },
+   {
+    "day": 29,
+    "cf1": 8.964,
+    "reference": 4.545
+   }
+  ],
+  "reference_cv": 0.487
+ },
+ "India": {
+  "block_id": "CampmierIndia_0004",
+  "dataset": "CampmierIndia",
+  "audit": [
+   {
+    "day": -7,
+    "cf1": 36.711,
+    "reference": 25.643
+   },
+   {
+    "day": -6,
+    "cf1": 40.083,
+    "reference": 28.683
+   },
+   {
+    "day": -5,
+    "cf1": 26.756,
+    "reference": 21.033
+   },
+   {
+    "day": -4,
+    "cf1": 10.175,
+    "reference": 7.025
+   },
+   {
+    "day": -3,
+    "cf1": 17.527,
+    "reference": 13.721
+   },
+   {
+    "day": -2,
+    "cf1": 28.199,
+    "reference": 19.191
+   },
+   {
+    "day": -1,
+    "cf1": 35.095,
+    "reference": 21.643
+   }
+  ],
+  "assessment": [
+   {
+    "day": 0,
+    "cf1": 47.507,
+    "reference": 26.013
+   },
+   {
+    "day": 1,
+    "cf1": 86.317,
+    "reference": 53.2
+   },
+   {
+    "day": 4,
+    "cf1": 101.192,
+    "reference": 65.337
+   },
+   {
+    "day": 5,
+    "cf1": 78.85,
+    "reference": 48.009
+   },
+   {
+    "day": 6,
+    "cf1": 73.391,
+    "reference": 44.508
+   },
+   {
+    "day": 7,
+    "cf1": 92.693,
+    "reference": 55.436
+   },
+   {
+    "day": 8,
+    "cf1": 84.674,
+    "reference": 50.092
+   },
+   {
+    "day": 9,
+    "cf1": 45.738,
+    "reference": 24.129
+   },
+   {
+    "day": 10,
+    "cf1": 50.772,
+    "reference": 28.346
+   },
+   {
+    "day": 11,
+    "cf1": 24.889,
+    "reference": 14.017
+   },
+   {
+    "day": 12,
+    "cf1": 29.27,
+    "reference": 17.375
+   },
+   {
+    "day": 13,
+    "cf1": 40.817,
+    "reference": 22.261
+   },
+   {
+    "day": 14,
+    "cf1": 46.697,
+    "reference": 26.262
+   },
+   {
+    "day": 15,
+    "cf1": 37.936,
+    "reference": 21.367
+   },
+   {
+    "day": 16,
+    "cf1": 21.984,
+    "reference": 14.055
+   },
+   {
+    "day": 17,
+    "cf1": 33.64,
+    "reference": 18.076
+   },
+   {
+    "day": 18,
+    "cf1": 74.526,
+    "reference": 40.404
+   },
+   {
+    "day": 19,
+    "cf1": 52.789,
+    "reference": 28.561
+   },
+   {
+    "day": 20,
+    "cf1": 61.543,
+    "reference": 32.939
+   },
+   {
+    "day": 21,
+    "cf1": 71.813,
+    "reference": 39.843
+   },
+   {
+    "day": 22,
+    "cf1": 65.698,
+    "reference": 34.367
+   },
+   {
+    "day": 23,
+    "cf1": 53.823,
+    "reference": 30.8
+   },
+   {
+    "day": 24,
+    "cf1": 47.998,
+    "reference": 25.668
+   },
+   {
+    "day": 25,
+    "cf1": 25.896,
+    "reference": 13.495
+   },
+   {
+    "day": 26,
+    "cf1": 36.431,
+    "reference": 17.756
+   },
+   {
+    "day": 27,
+    "cf1": 24.616,
+    "reference": 12.205
+   },
+   {
+    "day": 28,
+    "cf1": 13.472,
+    "reference": 7.145
+   },
+   {
+    "day": 29,
+    "cf1": 23.48,
+    "reference": 11.696
+   }
+  ],
+  "reference_cv": 0.516
+ },
+ "U.S.": {
+  "block_id": "EPA_US_24h_0226",
+  "dataset": "EPA_US_24h",
+  "audit": [
+   {
+    "day": -7,
+    "cf1": 8.179,
+    "reference": 6.067
+   },
+   {
+    "day": -6,
+    "cf1": 8.284,
+    "reference": 6.156
+   },
+   {
+    "day": -5,
+    "cf1": 4.881,
+    "reference": 4.794
+   },
+   {
+    "day": -4,
+    "cf1": 8.182,
+    "reference": 7.367
+   },
+   {
+    "day": -3,
+    "cf1": 10.717,
+    "reference": 8.404
+   },
+   {
+    "day": -2,
+    "cf1": 18.006,
+    "reference": 10.446
+   },
+   {
+    "day": -1,
+    "cf1": 1.905,
+    "reference": 2.675
+   }
+  ],
+  "assessment": [
+   {
+    "day": 2,
+    "cf1": 0.561,
+    "reference": 1.462
+   },
+   {
+    "day": 3,
+    "cf1": 2.571,
+    "reference": 3.398
+   },
+   {
+    "day": 4,
+    "cf1": 9.071,
+    "reference": 7.431
+   },
+   {
+    "day": 5,
+    "cf1": 0.984,
+    "reference": 2.619
+   },
+   {
+    "day": 6,
+    "cf1": 9.956,
+    "reference": 6.054
+   },
+   {
+    "day": 7,
+    "cf1": 10.775,
+    "reference": 6.26
+   },
+   {
+    "day": 8,
+    "cf1": 5.239,
+    "reference": 5.044
+   },
+   {
+    "day": 9,
+    "cf1": 7.902,
+    "reference": 5.604
+   },
+   {
+    "day": 10,
+    "cf1": 6.706,
+    "reference": 5.092
+   },
+   {
+    "day": 11,
+    "cf1": 8.822,
+    "reference": 6.492
+   },
+   {
+    "day": 12,
+    "cf1": 12.887,
+    "reference": 8.867
+   },
+   {
+    "day": 13,
+    "cf1": 21.75,
+    "reference": 16.081
+   },
+   {
+    "day": 14,
+    "cf1": 13.682,
+    "reference": 8.975
+   },
+   {
+    "day": 15,
+    "cf1": 4.343,
+    "reference": 4.346
+   },
+   {
+    "day": 16,
+    "cf1": 1.694,
+    "reference": 3.083
+   },
+   {
+    "day": 17,
+    "cf1": 14.135,
+    "reference": 9.585
+   },
+   {
+    "day": 18,
+    "cf1": 20.146,
+    "reference": 10.454
+   },
+   {
+    "day": 19,
+    "cf1": 14.329,
+    "reference": 9.4
+   },
+   {
+    "day": 20,
+    "cf1": 10.338,
+    "reference": 8.292
+   },
+   {
+    "day": 21,
+    "cf1": 10.969,
+    "reference": 8.667
+   },
+   {
+    "day": 22,
+    "cf1": 30.888,
+    "reference": 13.29
+   },
+   {
+    "day": 23,
+    "cf1": 2.492,
+    "reference": 3.977
+   },
+   {
+    "day": 24,
+    "cf1": 4.764,
+    "reference": 5.54
+   },
+   {
+    "day": 25,
+    "cf1": 6.868,
+    "reference": 4.89
+   },
+   {
+    "day": 26,
+    "cf1": 2.932,
+    "reference": 4.113
+   },
+   {
+    "day": 27,
+    "cf1": 9.342,
+    "reference": 6.696
+   },
+   {
+    "day": 28,
+    "cf1": 5.214,
+    "reference": 4.577
+   },
+   {
+    "day": 29,
+    "cf1": 2.253,
+    "reference": 3.223
+   }
+  ],
+  "reference_cv": 0.503
+ }
+}

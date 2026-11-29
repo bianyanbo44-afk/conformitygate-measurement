@@ -150,7 +150,11 @@ yield are distinct outcomes.
 `verify_review_policies.py` checks these summaries against the unchanged
 saved scores. The corresponding public numerical checks are under
 `revision_20261129_R2/results/`. No calibration or conformity model is refitted.
-The workflow labels distinguish same-period verification from future audits.
+Figure 1 was redrawn for the second revision as a mechanism figure: sensor
+and reference streams, frozen scoring, and the three uses of the review
+queue (same-period reference verification, expert assessment that leaves
+the label unverified, and later co-location). Its build script and inputs
+are in `revision_20261129_R2/figure1_mechanism/`.
 After materializing the scientific artifacts, run
 `python revision_20261129_R2/src/queue_identifiers_r2.py` to reproduce
 the identifier counts in `revision_20261129_R2/results/review_queue_identifiers.csv`.

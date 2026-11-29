@@ -1,0 +1,12 @@
+outer_fold,site,device,blocks
+0,Manchester,PA6,22
+0,York,PA10,19
+1,London,PA5,22
+1,Manchester,PA4,18
+2,London,PA2,22
+2,Manchester,PA2,2
+2,York,PA7,14
+3,London,PA9,21
+3,Manchester,PA1,20
+4,Manchester,PA3,20
+4,York,PA8,20
