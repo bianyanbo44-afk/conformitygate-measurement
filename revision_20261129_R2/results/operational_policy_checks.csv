@@ -1,0 +1,28 @@
+dataset,policy,prior_audit_days,review_fraction,eligible_blocks,review_blocks,expected_conforming_in_review,precision,conforming_all_blocks,all_block_yield,count_type
+QUANT,score_nomination_then_order,0,0.05,200,10,10.0,1.0,181,0.905,Observed count
+QUANT,fixed_epa_then_score,0,0.05,200,10,10.0,1.0,181,0.905,Observed count
+QUANT,fixed_epa_unranked,0,0.05,200,10,9.05,0.905,181,0.905,Expected count under random/tie-averaged ordering
+QUANT,score_nomination_then_order,0,0.1,200,20,20.0,1.0,181,0.905,Observed count
+QUANT,fixed_epa_then_score,0,0.1,200,20,20.0,1.0,181,0.905,Observed count
+QUANT,fixed_epa_unranked,0,0.1,200,20,18.1,0.905,181,0.905,Expected count under random/tie-averaged ordering
+QUANT,score_nomination_then_order,0,0.2,200,40,40.0,1.0,181,0.905,Observed count
+QUANT,fixed_epa_then_score,0,0.2,200,40,40.0,1.0,181,0.905,Observed count
+QUANT,fixed_epa_unranked,0,0.2,200,40,36.2,0.905,181,0.905,Expected count under random/tie-averaged ordering
+CampmierIndia,score_nomination_then_order,0,0.05,17,1,0.0,0.0,5,0.29411764705882354,Observed count
+CampmierIndia,fixed_epa_then_score,0,0.05,17,1,0.0,0.0,9,0.5294117647058824,Observed count
+CampmierIndia,fixed_epa_unranked,0,0.05,17,1,0.5294117647058824,0.5294117647058824,9,0.5294117647058824,Expected count under random/tie-averaged ordering
+CampmierIndia,score_nomination_then_order,0,0.1,17,2,0.0,0.0,5,0.29411764705882354,Observed count
+CampmierIndia,fixed_epa_then_score,0,0.1,17,2,0.0,0.0,9,0.5294117647058824,Observed count
+CampmierIndia,fixed_epa_unranked,0,0.1,17,2,1.0588235294117647,0.5294117647058824,9,0.5294117647058824,Expected count under random/tie-averaged ordering
+CampmierIndia,score_nomination_then_order,0,0.2,17,4,2.0,0.5,5,0.29411764705882354,Observed count
+CampmierIndia,fixed_epa_then_score,0,0.2,17,4,2.0,0.5,9,0.5294117647058824,Observed count
+CampmierIndia,fixed_epa_unranked,0,0.2,17,4,2.1176470588235294,0.5294117647058824,9,0.5294117647058824,Expected count under random/tie-averaged ordering
+EPA_US_24h,score_nomination_then_order,0,0.05,231,12,10.0,0.8333333333333334,129,0.5584415584415584,Observed count
+EPA_US_24h,fixed_epa_then_score,0,0.05,231,12,6.0,0.5,130,0.5627705627705628,Observed count
+EPA_US_24h,fixed_epa_unranked,0,0.05,231,12,6.753246753246753,0.5627705627705627,130,0.5627705627705628,Expected count under random/tie-averaged ordering
+EPA_US_24h,score_nomination_then_order,0,0.1,231,24,20.0,0.8333333333333334,129,0.5584415584415584,Observed count
+EPA_US_24h,fixed_epa_then_score,0,0.1,231,24,17.0,0.7083333333333334,130,0.5627705627705628,Observed count
+EPA_US_24h,fixed_epa_unranked,0,0.1,231,24,13.506493506493506,0.5627705627705627,130,0.5627705627705628,Expected count under random/tie-averaged ordering
+EPA_US_24h,score_nomination_then_order,0,0.2,231,47,32.0,0.6808510638297872,129,0.5584415584415584,Observed count
+EPA_US_24h,fixed_epa_then_score,0,0.2,231,47,28.0,0.5957446808510638,130,0.5627705627705628,Observed count
+EPA_US_24h,fixed_epa_unranked,0,0.2,231,47,26.450216450216452,0.5627705627705628,130,0.5627705627705628,Expected count under random/tie-averaged ordering

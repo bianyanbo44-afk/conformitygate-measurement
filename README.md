@@ -112,6 +112,45 @@ The Indian sensitivity retains eight evaluable blocks, AUROC 0.623
 completeness and feature settings, rather than every possible processing
 difference. Full results are in `revision_20261029/results/harmonized/`.
 
+## Historical verification and scope
+
+The score ranks completed 30-day products. Historical conformity requires
+reference observations covering the original assessment period, with at least
+23 paired daily means under the study protocol. Without these observations,
+expert review can flag sensor-data concerns but the historical label remains
+unverified. Later co-location evaluates subsequent performance. Allocating
+future co-location effort is a prospective use, not a benefit established by
+the retrospective review analysis.
+
+India provides exploratory evidence from 17 blocks within three site
+aggregates derived from seven sensors. Block-bootstrap intervals condition
+on these observed sites. Indian AUROC is 0.562 after frozen EPA-candidate
+deletion and 0.399 after excluding EPA candidates and their derived features
+and refitting. The common-feature sensitivity retains eight blocks with
+AUROC 0.623 (95% interval 0.412-0.860). These results qualify the primary
+Indian AUROC of 0.796 and do not establish transfer to unobserved settings.
+
+### Review counts at zero prior-audit budget
+
+| U.S. policy | Top 5%, 12 blocks | Top 10%, 24 blocks | Top 20%, 47 blocks |
+|---|---:|---:|---:|
+| Score nomination then score ordering | 10/12 (83.33%) | 20/24 (83.33%) | 32/47 (68.09%) |
+| Keep EPA products, order by score | 6/12 (50.00%) | 17/24 (70.83%) | 28/47 (59.57%) |
+| Unranked EPA, expected precision | 56.28% | 56.28% | 56.28% |
+
+The 27.06-percentage-point gains at 5% and 10% compare the first policy
+with unranked EPA review. Paired identifier-cluster bootstrap 95% intervals
+are 11.56-48.06 and 3.90-39.79 points, respectively. Queue sizes count
+deployment blocks drawn from 40 U.S. identifiers, not independent sensors.
+All-deployment product yield is 129/231 for score nomination and 130/231
+for fixed EPA. Candidate enrichment, review precision, and overall product
+yield are distinct outcomes.
+
+`verify_review_policies.py` checks these summaries against the unchanged
+saved scores. The corresponding public numerical checks are under
+`revision_20261129_R2/results/`. No calibration or conformity model is refitted.
+The workflow labels distinguish same-period verification from future audits.
+
 ## Evidence
 
 `revision_20261029/results/` contains full benchmarks, fixed-budget policies,

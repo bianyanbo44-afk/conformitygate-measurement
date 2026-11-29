@@ -87,11 +87,11 @@ def framework():
     nodes=[('Target sensor blocks','Same daily interface\nPermitted prior audits'),
            ('Source-fitted features','UK imputation and scaling\nI/E/P and audit features'),
            ('Frozen UK classifier','No target-label tuning\nOne score per candidate'),
-           ('Review prioritization','Rank candidate products\nThen verify with references')]
+           ('Review prioritization','Review historical evidence\nPlan future co-location')]
     for x,(head,body) in zip([.15,3.05,5.95,8.85],nodes):box(ax,x,1.95,2.5,1.4,head,body)
     for x in [2.65,5.55,8.45]:arrow(ax,(x,2.65),(x+.4,2.65))
-    box(ax,.15,.25,5.4,1.05,'Target assessment references','At least 23 paired days; hidden during scoring',True)
-    box(ax,6.0,.25,5.35,1.05,'Evaluation and verification','AUROC; review precision; matched yield\nDocument reference-backed final products')
+    box(ax,.15,.25,5.4,1.05,'Target assessment references','Same assessment period; at least 23 paired days\nHidden during scoring',True)
+    box(ax,6.0,.25,5.35,1.05,'Historical conformity','Same-period reference observations required\nLater co-location tests subsequent performance')
     arrow(ax,(5.55,.78),(6.0,.78),True)
     arrow(ax,(10.1,1.95),(10.1,1.3))
     export(fig,'figure1_workflow')
