@@ -1,9 +1,7 @@
-"""Figures 6 and 7 for the second reviewer round, from saved result tables only.
+"""Draw error-target comparisons and label-sensitivity figures.
 
-Figure 6: why a requirement-set target ranks better than error magnitude.
-Figure 7: concentration conditions, R2 dependence, and label robustness.
-Style, export, and alignment rules are shared with publication_figures.py.
-"""
+Inputs are the saved result tables. Layout and export functions are shared
+with publication_figures.py."""
 import json,hashlib
 import numpy as np
 import pandas as pd

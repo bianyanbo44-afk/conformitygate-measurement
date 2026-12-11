@@ -1,7 +1,7 @@
 {
   "archive/submitted_specification.zip": {
-    "sha256": "07654d5b3a6d8d1f95fba4e17c126ff3fbd3247e0724aaee6fd7ef3bfe5188d3",
-    "bytes": 16824653,
+    "sha256": "add2e77a20c41125d42a81f32d190aca257bc92cc89a413a25705aa85f55befd",
+    "bytes": 16747877,
     "parts": [
       ".artifact_parts/archive__submitted_specification.zip.000.bin",
       ".artifact_parts/archive__submitted_specification.zip.001.bin",

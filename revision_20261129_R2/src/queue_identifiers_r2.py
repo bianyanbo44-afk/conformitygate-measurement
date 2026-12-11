@@ -1,9 +1,7 @@
-"""Distinct U.S. identifiers inside the R2 deployment-review queues (Section 3.5).
+"""Summarize collocation identifiers in U.S. deployment-review queues.
 
-Uses the same queue definition as build_r2_figures_and_evidence.evidence():
-one ConformityGate-nominated product per block at zero prior-audit budget,
-ordered by score, review size ceil(q * blocks).
-"""
+At zero prior-reference budget, select the highest-scoring product per block,
+order the selected products by score, and take ceil(q * blocks) products."""
 from pathlib import Path
 import numpy as np
 import pandas as pd

@@ -1,16 +1,8 @@
-"""Measurement R2, Figure 1, version 3: polish pass on v2 (two data streams), component by component.
+"""Draw the ConformityGate workflow as an editable SVG.
 
-Changes from v2:
-- composition: UK blocks top left (the fold loop ends on them), external blocks in a short tube bottom left; the
-  two streams split at a plain junction instead of a clock-like glyph; stream key beside the UK input;
-- calibration: six named pipeline chips (CF1 and EPA fixed, grey; OLS, Ridge, RF, HGB fitted, orange);
-- features: a labelled feature-builder trapezoid and lettered I/E/P/A squares;
-- conformity check: calibrated-vs-reference scatter inside a green acceptance wedge, four checks;
-- the conformity HGB is the hero bowtie; the frozen copy in the bottom band is the same bowtie with an ice badge,
-  fed by the same chips and features;
-- evaluation arrows carry small badges (ROC curve, products, queue).
-Usage: python build_fig1_v3.py <out.svg>
-"""
+The diagram covers sensor and reference processing, calibration, feature
+construction, UK model fitting and external-product review.
+Usage: python build_fig1_v3.py <out.svg>"""
 import json
 import math
 import sys

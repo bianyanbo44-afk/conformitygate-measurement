@@ -1,9 +1,6 @@
-"""Five main figures and one supplementary diagnostic, from saved scores only.
+"""Draw ranking, deployment-policy and feature-comparison figures.
 
-Contract: distinguish transferred ranking, within-family information, and
-deployment utility. All observed candidates in each declared stratum are used.
-183 mm width; editable Arial text; 600-dpi lossless raster companions.
-"""
+Exports use 183 mm width, editable text and 600-dpi raster companions."""
 from pathlib import Path
 import sys,os,json,hashlib
 import numpy as np

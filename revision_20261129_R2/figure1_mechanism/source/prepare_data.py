@@ -1,10 +1,7 @@
-"""Measured inputs drawn in the Figure 1 mechanism schematic (no new analysis).
+"""Prepare fold counts and example time series for Figure 1.
 
-Writes ../source_data/fold_groups.csv: UK evaluable blocks per site-device group and outer fold (zero budget,
-one row per block), and ../source_data/thumbnails.json: one 30-day block per domain with its seven
-pre-assessment audit days, raw CF1 daily means and reference daily means, for the input thumbnails.
-Run with the analysis environment: revision_20261029/.venv/Scripts/python.exe prepare_data.py
-"""
+Writes source_data/fold_groups.csv and source_data/thumbnails.json from the
+saved scores and processed daily data."""
 from pathlib import Path
 import json
 

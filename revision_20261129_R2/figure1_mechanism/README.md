@@ -1,21 +1,19 @@
-# Figure 1 (second revision): mechanism figure
+# Figure 1: ConformityGate workflow
 
-Figure 1 was redrawn for the second revision. The published files are
-`revision_20261029/manuscript/figures/figure1_workflow.{pdf,svg,png,tiff}`.
+The diagram shows sensor and reference processing, calibration, feature construction, UK model fitting, and review of external data products.
 
-- `source/build_fig1_v3.py` writes the vector figure (`fig1_mechanism.svg`):
-  `python revision_20261129_R2/figure1_mechanism/source/build_fig1_v3.py fig1_mechanism.svg`.
-- `source/figkit.py` holds the shared drawing toolkit (canvas, palette, text
-  with measured bounding boxes, glyphs). Text widths use the Comic Sans MS and
-  Times New Roman font files from `C:/Windows/Fonts/`.
-- `source_data/fold_groups.csv` lists evaluable UK blocks per site-device group
-  and outer fold; `source_data/thumbnails.json` holds the three example blocks
-  shown as thumbnails (raw CF1 and reference daily means, seven pre-assessment
-  audit days and the 30-day assessment block). `source/prepare_data.py` derives
-  both from the saved scores and the processed daily table; the daily table
-  itself is built from the public datasets and is not redistributed here.
-- The PDF, PNG and TIFF were exported after importing the SVG into Adobe
-  Illustrator; text remains editable and no raster images are embedded.
+## Draw the figure
 
-The figure contains no new analysis: fold sizes and thumbnail series are read
-from existing inputs, and the bars, queue and scatter glyphs are schematic.
+```sh
+python revision_20261129_R2/figure1_mechanism/source/build_fig1_v3.py fig1_mechanism.svg
+```
+
+`source/figkit.py` provides the canvas, palette and text layout. The drawing uses Comic Sans MS and Times New Roman from `C:/Windows/Fonts/`.
+
+## Source data
+
+- `source_data/fold_groups.csv`: UK assessment blocks by site-device group and outer fold.
+- `source_data/thumbnails.json`: example blocks from the three domains, with raw CF1 and reference daily means for the seven prior-reference days and the 30-day assessment period.
+- `source/prepare_data.py`: creates these inputs from the saved scores and processed daily data.
+
+The final PDF, SVG, PNG and TIFF exports are in `revision_20261029/manuscript/figures/figure1_workflow.*`. PDF and raster exports were produced from the SVG in Adobe Illustrator. Queue symbols and scatter glyphs illustrate the workflow; the example time series come from the listed source data.

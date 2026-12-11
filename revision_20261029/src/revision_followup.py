@@ -1,13 +1,7 @@
-"""Second-round reviewer analyses on saved scores (no model refitting).
+"""Ranking and label-sensitivity analyses from saved scores.
 
-1. Measured-error rankings (Reviewer 2, Comment 1): rank candidates by the measured
-   assessment RMSE or absolute bias. These need the hidden reference, so they are an
-   oracle reference point, not a deployable comparator.
-2. Label without R2 (Reviewer 4, Comment 3): frozen-score AUROC when the composite
-   label uses slope, intercept, and error only.
-3. Concentration dependence (Reviewer 4, Comment 3): R2 versus within-block reference
-   variability, and frozen-score AUROC in low- and high-variability blocks.
-"""
+Includes reference-assisted RMSE and bias rankings, a composite label without
+the R2 criterion, and ranking by within-block concentration variability."""
 import numpy as np
 import pandas as pd
 from scipy.stats import spearmanr

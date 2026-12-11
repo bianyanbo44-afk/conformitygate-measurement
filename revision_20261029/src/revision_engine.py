@@ -1,8 +1,7 @@
-"""Reviewer-directed outer-isolated calibration and conformity experiments.
+"""Outer-isolated calibration and conformity-ranking experiments.
 
-All assessment-reference labels are constructed after sensor feature summaries.
-Targets of the error-regression comparators are never prediction inputs.
-"""
+Sensor summaries and assessment-reference labels are constructed separately.
+Error-regression comparators predict their training targets from sensor features."""
 import os
 os.environ.setdefault('OMP_NUM_THREADS','1')
 os.environ.setdefault('OPENBLAS_NUM_THREADS','1')
