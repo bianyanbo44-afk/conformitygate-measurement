@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "Please cite the Zenodo archive version used and the related Measurement article."
+title: "ConformityGate: reproducibility code and numerical evidence for the accepted R2 article"
+type: software
+version: "R2-final-20261211"
+date-released: 2026-12-11
+authors:
+  - family-names: Bian
+    given-names: Yanbo
+    affiliation: "Weihai Campus, Beijing Jiaotong University"
+  - family-names: Wang
+    given-names: Zhihai
+    affiliation: "School of Computer Science and Technology, Beijing Jiaotong University"
+repository-code: "https://github.com/bianyanbo44-afk/conformitygate-measurement"
+commit: "9811fd9390cfb47ffd0e34ed9d4923f8ef93f696"
+license: MIT
